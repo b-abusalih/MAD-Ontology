@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: Please cite the journal article below and record the repository commit you used.
+type: dataset
+title: MAD-Onto | An OWL ontology for mobile app development
+authors:
+- family-names: Abu-Salih
+  given-names: Bilal
+url: https://github.com/b-abusalih/MAD-Ontology
+keywords:
+- ontology
+- owl
+- rdf
+- semantic-web
+- mobile-app-development
+- knowledge-representation
+- sparql
+preferred-citation:
+  type: article
+  title: 'MAD-Onto: an ontology design for mobile app development'
+  authors:
+  - family-names: Abu-Salih
+    given-names: Bilal
+  - family-names: Al-Tawil
+    given-names: Marwan
+  - family-names: Khoury
+    given-names: Ansar
+  - family-names: Al-Qudah
+    given-names: Dana A.
+  - family-names: Abu Zaid
+    given-names: Isra’a
+  - family-names: Alabdale
+    given-names: Marwa
+  - family-names: Azar
+    given-names: Dima
+  journal: Frontiers in Artificial Intelligence
+  year: 2025
+  volume: 8
+  start: '1508225'
+  doi: 10.3389/frai.2025.1508225
+  url: https://doi.org/10.3389/frai.2025.1508225
