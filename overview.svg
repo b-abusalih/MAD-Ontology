@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-labelledby="title desc"><title id="title">Development approaches</title><desc id="desc">Selected classes, from broader to narrower</desc><g font-family="Arial, Liberation Sans, Helvetica, sans-serif">
+<rect x="0" y="0" width="1000" height="400" rx="14" fill="#F5F9FB"/>
+<rect x="0" y="0" width="9" height="400" rx="0" fill="#007970"/>
+<text x="36" y="45" fill="#142F46" font-size="29" font-weight="700" text-anchor="start">Development approaches</text>
+<text x="966" y="44" fill="#38576E" font-size="18" font-weight="400" text-anchor="end">Selected classes, from broader to narrower</text>
+<path d="M36 66 L966 66" fill="none" stroke="#DCE6EC" stroke-width="2"/>
+<text x="500" y="104" fill="#142F46" font-size="25" font-weight="700" text-anchor="middle">dev:DevelopmentApproach</text>
+<path d="M500 115 L500 130" fill="none" stroke="#38576E" stroke-width="2"/>
+<path d="M186 130 L814 130" fill="none" stroke="#38576E" stroke-width="2"/>
+<path d="M186 130 L186 144" fill="none" stroke="#38576E" stroke-width="2"/>
+<rect x="38" y="144" width="296" height="38" rx="5" fill="#007970"/>
+<text x="186" y="170" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">dev:CrossPlatform</text>
+<path d="M52 182 L52 204" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<path d="M52 204 L65 204" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<text x="71" y="211" fill="#142F46" font-size="19" font-weight="400" text-anchor="start">dev:Cross-compiled</text>
+<path d="M52 216 L52 238" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<path d="M52 238 L65 238" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<text x="71" y="245" fill="#142F46" font-size="19" font-weight="400" text-anchor="start">dev:Hybrid</text>
+<path d="M52 250 L52 272" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<path d="M52 272 L65 272" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<text x="71" y="279" fill="#142F46" font-size="19" font-weight="400" text-anchor="start">dev:Interpreted</text>
+<path d="M52 284 L52 306" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<path d="M52 306 L65 306" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<text x="71" y="313" fill="#142F46" font-size="19" font-weight="400" text-anchor="start">mad:JavaScriptBridging</text>
+<path d="M52 318 L52 340" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<path d="M52 340 L65 340" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<text x="71" y="347" fill="#142F46" font-size="19" font-weight="400" text-anchor="start">dev:Model-Driven</text>
+<path d="M52 352 L52 374" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<path d="M52 374 L65 374" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<text x="71" y="381" fill="#142F46" font-size="19" font-weight="400" text-anchor="start">dev:ProgressiveWebApps</text>
+<path d="M500 130 L500 144" fill="none" stroke="#38576E" stroke-width="2"/>
+<rect x="352" y="144" width="296" height="38" rx="5" fill="#007970"/>
+<text x="500" y="170" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">dev:MobileWeb</text>
+<path d="M366 182 L366 204" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<path d="M366 204 L379 204" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<text x="385" y="211" fill="#142F46" font-size="19" font-weight="400" text-anchor="start">mad:AdaptiveDesign</text>
+<path d="M366 216 L366 238" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<path d="M366 238 L379 238" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<text x="385" y="245" fill="#142F46" font-size="19" font-weight="400" text-anchor="start">mad:ResponsiveDesign</text>
+<path d="M814 130 L814 144" fill="none" stroke="#38576E" stroke-width="2"/>
+<rect x="666" y="144" width="296" height="38" rx="5" fill="#007970"/>
+<text x="814" y="170" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">dev:Native</text>
+<path d="M680 182 L680 204" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<path d="M680 204 L693 204" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<text x="699" y="211" fill="#142F46" font-size="19" font-weight="400" text-anchor="start">dev:AndroidDevelopment</text>
+<path d="M680 216 L680 238" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<path d="M680 238 L693 238" fill="none" stroke="#8CA9B6" stroke-width="2"/>
+<text x="699" y="245" fill="#142F46" font-size="19" font-weight="400" text-anchor="start">dev:iOSDevelopment</text>
+</g></svg>
