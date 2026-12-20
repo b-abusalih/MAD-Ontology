@@ -1,0 +1,274 @@
+Term,Kind,Parent class or type,Domain,Range,IRI
+mad:AdaptiveDesign,Class,dev:MobileWeb,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#AdaptiveDesign
+dev:Android,Class,dev:MobilePlatform,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Android
+dev:AndroidDevelopment,Class,dev:Native,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#AndroidDevelopment
+mad:API_Development,Class,mad:SupportingTechnology,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#API_Development
+dev:AppMarket,Class,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#AppMarket
+mad:ArtificialIntelligence,Class,mad:EmergingTechnology,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#ArtificialIntelligence
+mad:AugmentedReality,Class,mad:EmergingTechnology,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#AugmentedReality
+mad:AutomaticReferenceCounting,Class,dev:MemoryManagement,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#AutomaticReferenceCounting
+dev:BackendDeveloper,Class,dev:MobileAppDeveloper,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#BackendDeveloper
+dev:BackEndDevelopment,Class,dev:DevelopmentEnd,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#BackEndDevelopment
+dev:BackendFramework,Class,dev:DevelopmentLibrary,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#BackendFramework
+dev:BackendLanguage,Class,dev:DevelopmentLanguage,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#BackendLanguage
+mad:Blockchain,Class,mad:EmergingTechnology,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Blockchain
+mad:CameraAccess,Class,dev:DeviceAccessManager,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#CameraAccess
+mad:CloudService,Class,mad:SupportingTechnology,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#CloudService
+mad:CompiledLanguage,Class,dev:BackendLanguage,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#CompiledLanguage
+mad:Component-based,Class,dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Component-based
+mad:ComputerVision,Class,mad:ArtificialIntelligence,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#ComputerVision
+mad:Containerization,Class,dev:ExecutionEnvironment,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Containerization
+dev:Cross-compiled,Class,dev:CrossPlatform,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Cross-compiled
+dev:CrossPlatform,Class,dev:DevelopmentApproach,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#CrossPlatform
+mad:Database,Class,mad:SupportingTechnology,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Database
+mad:DataFramework,Class,dev:BackendFramework,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#DataFramework
+dev:DevelopmentApproach,Class,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#DevelopmentApproach
+dev:DevelopmentEnd,Class,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#DevelopmentEnd
+dev:DevelopmentLanguage,Class,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#DevelopmentLanguage
+dev:DevelopmentLibrary,Class,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#DevelopmentLibrary
+dev:DevelopmentToolCost,Class,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#DevelopmentToolCost
+dev:DeviceAccessManager,Class,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#DeviceAccessManager
+mad:DevOpsEngineer,Class,dev:MobileAppDeveloper,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#DevOpsEngineer
+mad:EmergingTechnology,Class,,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#EmergingTechnology
+dev:ExecutionEnvironment,Class,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#ExecutionEnvironment
+dev:FI-Framework_Library,Class,dev:FrontEndDevelopment,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#FI-Framework_Library
+dev:FI-Language,Class,dev:FrontEndDevelopment,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#FI-Language
+ex:FrontendArchitecture,Class,dev:FrontEndDevelopment,,,http://example.com/ontology/FrontendArchitecture
+dev:FrontendDeveloper,Class,dev:MobileAppDeveloper,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#FrontendDeveloper
+dev:FrontEndDevelopment,Class,dev:DevelopmentEnd,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#FrontEndDevelopment
+dev:FrontendFramework,Class,dev:DevelopmentLibrary,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#FrontendFramework
+dev:FrontendLanguage,Class,dev:DevelopmentLanguage,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#FrontendLanguage
+mad:FullStackDeveloper,Class,dev:MobileAppDeveloper,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#FullStackDeveloper
+mad:GarbageCollection,Class,dev:MemoryManagement,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#GarbageCollection
+mad:HardwareIntegration,Class,dev:DeviceAccessManager,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#HardwareIntegration
+mad:Hybrid,Class,dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Hybrid
+dev:Hybrid,Class,dev:CrossPlatform,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Hybrid
+dev:IDE,Class,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#IDE
+mad:InternetOfThings,Class,mad:EmergingTechnology,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#InternetOfThings
+dev:Interpreted,Class,dev:CrossPlatform,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Interpreted
+mad:InterpretedLanguage,Class,dev:BackendLanguage,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#InterpretedLanguage
+dev:iOS,Class,dev:MobilePlatform,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#iOS
+dev:iOSDevelopment,Class,dev:Native,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#iOSDevelopment
+mad:JavaScriptBridging,Class,dev:CrossPlatform,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#JavaScriptBridging
+mad:LocationServices,Class,dev:DeviceAccessManager,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#LocationServices
+mad:MachineLearning,Class,mad:ArtificialIntelligence,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#MachineLearning
+mad:ManualMemoryManagement,Class,dev:MemoryManagement,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#ManualMemoryManagement
+mad:Markup,Class,dev:FrontendLanguage,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Markup
+mad:MemoryLeakDetection,Class,dev:MemoryManagement,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#MemoryLeakDetection
+dev:MemoryManagement,Class,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MemoryManagement
+mad:MobileApp,Class,,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#MobileApp
+dev:MobileAppDeveloper,Class,mad:Person,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MobileAppDeveloper
+mad:MobileAppTester,Class,mad:Person,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#MobileAppTester
+ex:MobileOS,Class,dev:ExecutionEnvironment,,,http://example.com/ontology/MobileOS
+dev:MobilePlatform,Class,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MobilePlatform
+dev:MobileWeb,Class,dev:DevelopmentApproach,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MobileWeb
+dev:Model-Driven,Class,dev:CrossPlatform,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Model-Driven
+dev:Native,Class,dev:DevelopmentApproach,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Native
+mad:NaturalLanguageProcessing,Class,mad:ArtificialIntelligence,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#NaturalLanguageProcessing
+mad:NoSQL,Class,mad:Database,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#NoSQL
+mad:PermissionsManagement,Class,dev:DeviceAccessManager,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#PermissionsManagement
+mad:Person,Class,,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Person
+dev:ProgressiveWebApps,Class,dev:CrossPlatform,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#ProgressiveWebApps
+mad:QAEngineer,Class,mad:MobileAppTester,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#QAEngineer
+mad:RelationalDB,Class,mad:Database,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#RelationalDB
+mad:ResponsiveDesign,Class,dev:MobileWeb,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#ResponsiveDesign
+mad:RuntimeEnvironment,Class,dev:ExecutionEnvironment,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#RuntimeEnvironment
+mad:Scripting,Class,dev:FrontendLanguage,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Scripting
+dev:SDK,Class,dev:FrontEndDevelopment,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#SDK
+mad:SensorAccess,Class,dev:DeviceAccessManager,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#SensorAccess
+mad:StorageAccess,Class,dev:DeviceAccessManager,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#StorageAccess
+mad:Stylesheet,Class,dev:FrontendLanguage,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Stylesheet
+mad:SupportingTechnology,Class,,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#SupportingTechnology
+ex:UIUXDesign,Class,dev:FrontEndDevelopment,,,http://example.com/ontology/UIUXDesign
+mad:UIUXDesigner,Class,dev:FrontendDeveloper,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#UIUXDesigner
+mad:VirtualReality,Class,mad:EmergingTechnology,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#VirtualReality
+mad:WebFramework,Class,dev:BackendFramework,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#WebFramework
+dev:WindowsPhone,Class,dev:MobilePlatform,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#WindowsPhone
+mad:compatibleWith,ObjectProperty,,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#compatibleWith
+ex:deployedOn,ObjectProperty,,mad:MobileApp,dev:MobilePlatform,http://example.com/ontology/deployedOn
+ex:designedFor,ObjectProperty,,ex:UIUXDesign,dev:MobilePlatform,http://example.com/ontology/designedFor
+ex:developedUsing,ObjectProperty,,mad:MobileApp,dev:DevelopmentApproach | dev:DevelopmentEnd | dev:DevelopmentLanguage | dev:DevelopmentLibrary | dev:IDE,http://example.com/ontology/developedUsing
+dev:hasExecuationEnvironment,ObjectProperty,,dev:Hybrid,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#hasExecuationEnvironment
+ex:includesPlatform,ObjectProperty,,dev:Native,dev:AndroidDevelopment | dev:iOSDevelopment,http://example.com/ontology/includesPlatform
+ex:managesAccess,ObjectProperty,,dev:DeviceAccessManager,mad:CameraAccess | mad:HardwareIntegration | mad:LocationServices | mad:PermissionsManagement | mad:SensorAccess | mad:StorageAccess,http://example.com/ontology/managesAccess
+mad:requires,ObjectProperty,,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#requires
+mad:requiresDB,ObjectProperty,,dev:BackEndDevelopment,mad:Database,http://www.semanticweb.org/user/ontologies//MAD-Ontology#requiresDB
+mad:runsOnOS,ObjectProperty,,dev:ExecutionEnvironment,dev:MobilePlatform,http://www.semanticweb.org/user/ontologies//MAD-Ontology#runsOnOS
+mad:useAI,ObjectProperty,,mad:MobileApp,mad:ArtificialIntelligence,http://www.semanticweb.org/user/ontologies//MAD-Ontology#useAI
+mad:useAR,ObjectProperty,,mad:MobileApp,mad:AugmentedReality,http://www.semanticweb.org/user/ontologies//MAD-Ontology#useAR
+mad:useBlockchain,ObjectProperty,,mad:MobileApp,mad:Blockchain,http://www.semanticweb.org/user/ontologies//MAD-Ontology#useBlockchain
+mad:useEmergingTech,ObjectProperty,,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#useEmergingTech
+dev:useIDE,ObjectProperty,owl:FunctionalProperty,dev:AndroidDevelopment | dev:CrossPlatform | dev:MobileWeb | dev:iOSDevelopment,dev:IDE,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#useIDE
+mad:useIoT,ObjectProperty,,mad:MobileApp,mad:InternetOfThings,http://www.semanticweb.org/user/ontologies//MAD-Ontology#useIoT
+dev:useProgramingLanguage,ObjectProperty,,dev:DevelopmentApproach,dev:DevelopmentLanguage,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#useProgramingLanguage
+mad:uses,ObjectProperty,,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#uses
+ex:usesContainerization,ObjectProperty,,dev:ExecutionEnvironment,mad:Containerization,http://example.com/ontology/usesContainerization
+dev:useSDK,ObjectProperty,owl:FunctionalProperty,dev:DevelopmentApproach,dev:SDK,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#useSDK
+mad:useVR,ObjectProperty,,mad:MobileApp,mad:VirtualReality,http://www.semanticweb.org/user/ontologies//MAD-Ontology#useVR
+ex:utilizesRuntime,ObjectProperty,,dev:ExecutionEnvironment,mad:RuntimeEnvironment,http://example.com/ontology/utilizesRuntime
+dev:hasExecutionEnvironment,AnnotationProperty,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#hasExecutionEnvironment
+dev:hasFrontendFramework,AnnotationProperty,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#hasFrontendFramework
+dev:useProgramingLanguage,AnnotationProperty,,,dev:DevelopmentLanguage,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#useProgramingLanguage
+dev:useSDK,AnnotationProperty,,,dev:SDK,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#useSDK
+ex:.NETCore,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/.NETCore
+ex:.NETRuntime,NamedIndividual,mad:RuntimeEnvironment,,,http://example.com/ontology/.NETRuntime
+dev:Adobe_AIR,NamedIndividual,dev:FrontendFramework | dev:Interpreted,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Adobe_AIR
+dev:Adobe_Animate,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Adobe_Animate
+ex:Android,NamedIndividual,ex:MobileOS,,,http://example.com/ontology/Android
+dev:Android_Development,NamedIndividual,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Android_Development
+dev:Android_Studio,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Android_Studio
+ex:Angular,NamedIndividual,dev:FI-Framework_Library,,,http://example.com/ontology/Angular
+dev:Angular,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Angular
+dev:AppCode,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#AppCode
+dev:AppGyver,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#AppGyver
+dev:Appian,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Appian
+dev:Applause,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Applause
+dev:Apportable,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Apportable
+ex:ASP.NET,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/ASP.NET
+dev:Automobile,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Automobile
+mad:AWS,NamedIndividual,mad:CloudService,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#AWS
+dev:AXIOM,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#AXIOM
+mad:Azure,NamedIndividual,mad:CloudService,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Azure
+ex:Backbone.js,NamedIndividual,dev:FI-Framework_Library,,,http://example.com/ontology/Backbone.js
+dev:BlackBerry_JDE,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#BlackBerry_JDE
+ex:BlackBerryOS,NamedIndividual,ex:MobileOS,,,http://example.com/ontology/BlackBerryOS
+dev:Browser,NamedIndividual,dev:ExecutionEnvironment,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Browser
+dev:Capacitor,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Capacitor
+dev:Cocoon,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Cocoon
+dev:Codename_One,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Codename_One
+dev:Commercial,NamedIndividual,dev:DevelopmentToolCost,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Commercial
+dev:Cordova,NamedIndividual,dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Cordova
+dev:Corona,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Corona
+dev:Crosslight,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Crosslight
+ex:CSS,NamedIndividual,dev:FI-Language,,,http://example.com/ontology/CSS
+dev:CSS,NamedIndividual,dev:FrontendLanguage,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#CSS
+ex:DartVM,NamedIndividual,mad:RuntimeEnvironment,,,http://example.com/ontology/DartVM
+ex:DataFramework,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/DataFramework
+ex:Django,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/Django
+mad:Docker,NamedIndividual,mad:Containerization,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Docker
+dev:DragonRAD,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#DragonRAD
+ex:Dropwizard,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/Dropwizard
+dev:Eclipse,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Eclipse
+dev:ELIPS_Studio,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#ELIPS_Studio
+dev:Embarcadero_Delphi_XE2,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Embarcadero_Delphi_XE2
+ex:Ember.js,NamedIndividual,dev:FI-Framework_Library,,,http://example.com/ontology/Ember.js
+dev:Ember.js,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Ember.js
+dev:EvoThings,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#EvoThings
+ex:Express.js,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/Express.js
+mad:Firebase,NamedIndividual,mad:NoSQL,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Firebase
+ex:Flask,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/Flask
+dev:Flutter,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Flutter
+ex:Flux,NamedIndividual,ex:FrontendArchitecture,,,http://example.com/ontology/Flux
+dev:Framework7,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Framework7
+dev:Free,NamedIndividual,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Free
+ex:Freemium,NamedIndividual,dev:DevelopmentToolCost,,,http://example.com/ontology/Freemium
+dev:Fusetools,NamedIndividual,dev:FrontendFramework | dev:Interpreted,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Fusetools
+dev:Glimmer.js,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Glimmer.js
+mad:Google_Cloud_Platform,NamedIndividual,mad:CloudService,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Google_Cloud_Platform
+dev:Google_Play_Store,NamedIndividual,dev:AppMarket,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Google_Play_Store
+ex:HarmonyOS,NamedIndividual,ex:MobileOS,,,http://example.com/ontology/HarmonyOS
+ex:HTML,NamedIndividual,dev:FI-Language,,,http://example.com/ontology/HTML
+dev:HTML,NamedIndividual,dev:FrontendLanguage,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#HTML
+dev:Intel_App_Framework,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Intel_App_Framework
+dev:Intel_XDK,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Intel_XDK
+dev:IntelliJ_IDEA,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#IntelliJ_IDEA
+dev:Interpeter,NamedIndividual,dev:ExecutionEnvironment,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Interpeter
+dev:Ionic_Framework,NamedIndividual,dev:FrontendFramework | dev:Hybrid | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Ionic_Framework
+ex:iOS,NamedIndividual,ex:MobileOS,,,http://example.com/ontology/iOS
+dev:IOS_Development,NamedIndividual,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#IOS_Development
+dev:iTunes_Apps_Store,NamedIndividual,dev:AppMarket,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#iTunes_Apps_Store
+dev:Jasonette,NamedIndividual,dev:FrontendFramework | dev:Interpreted,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Jasonette
+dev:Java,NamedIndividual,dev:BackendLanguage,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Java
+ex:JavaEE,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/JavaEE
+ex:JavaScript,NamedIndividual,dev:FI-Language,,,http://example.com/ontology/JavaScript
+dev:JavaScript,NamedIndividual,dev:FrontendLanguage,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#JavaScript
+ex:JavaScriptEngine,NamedIndividual,mad:RuntimeEnvironment,,,http://example.com/ontology/JavaScriptEngine
+ex:JavaVirtualMachine,NamedIndividual,mad:RuntimeEnvironment,,,http://example.com/ontology/JavaVirtualMachine
+ex:JSX,NamedIndividual,dev:FI-Language,,,http://example.com/ontology/JSX
+ex:KaiOS,NamedIndividual,ex:MobileOS,,,http://example.com/ontology/KaiOS
+dev:Kony,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Kony
+mad:Kubernetes,NamedIndividual,mad:Containerization,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Kubernetes
+ex:Laravel,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/Laravel
+dev:Lazarus_IDE,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Lazarus_IDE
+ex:LESS,NamedIndividual,dev:FI-Language,,,http://example.com/ontology/LESS
+dev:LuaView,NamedIndividual,dev:FrontendFramework | dev:Interpreted,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#LuaView
+mad:LXC,NamedIndividual,mad:Containerization,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#LXC
+mad:LXD,NamedIndividual,mad:Containerization,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#LXD
+dev:MAML,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MAML
+dev:Marmalade,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Marmalade
+dev:MD,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MD
+dev:mdsl,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#mdsl
+dev:Mendix,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Mendix
+dev:Microsoft_Visual_Studio,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Microsoft_Visual_Studio
+dev:Mithril,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Mithril
+dev:MobDSL,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MobDSL
+dev:Mobia_Modeler,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Mobia_Modeler
+dev:Mobl,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Mobl
+dev:MobML,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MobML
+mad:MongoDB,NamedIndividual,mad:NoSQL,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#MongoDB
+dev:MonoCross,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MonoCross
+dev:MonoDevelop,NamedIndividual,dev:FrontendFramework | dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MonoDevelop
+dev:Moon.js,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Moon.js
+dev:MOPPET,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MOPPET
+dev:MoSync,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework | dev:Interpreted,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#MoSync
+ex:MVC,NamedIndividual,ex:FrontendArchitecture,,,http://example.com/ontology/MVC
+ex:MVP,NamedIndividual,ex:FrontendArchitecture,,,http://example.com/ontology/MVP
+ex:MVVM,NamedIndividual,ex:FrontendArchitecture,,,http://example.com/ontology/MVVM
+mad:MySQL,NamedIndividual,mad:RelationalDB,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#MySQL
+dev:NativeByteCode,NamedIndividual,dev:ExecutionEnvironment,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#NativeByteCode
+dev:NativeScript,NamedIndividual,dev:FrontendFramework | dev:Interpreted,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#NativeScript
+ex:Node.js,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/Node.js
+dev:NSB/AppStudio,NamedIndividual,dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#NSB/AppStudio
+dev:Onsen_UI,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Onsen_UI
+mad:OpenShift,NamedIndividual,mad:Containerization,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#OpenShift
+ex:OpenSource,NamedIndividual,dev:DevelopmentToolCost,,,http://example.com/ontology/OpenSource
+dev:PhoneGap,NamedIndividual,dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#PhoneGap
+dev:PHP,NamedIndividual,dev:BackendLanguage,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#PHP
+mad:Podman,NamedIndividual,mad:Containerization,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#Podman
+dev:Polymer,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Polymer
+mad:PostgreSQL,NamedIndividual,mad:RelationalDB,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#PostgreSQL
+dev:Preact,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Preact
+dev:Python,NamedIndividual,dev:BackendLanguage,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Python
+dev:Qt_Mobile,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Qt_Mobile
+dev:Quasar_Framework,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Quasar_Framework
+dev:RAD_Studio_(Delphi),NamedIndividual,,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#RAD_Studio_(Delphi)
+dev:React.js,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#React.js
+dev:React_Native,NamedIndividual,mad:JavaScriptBridging | dev:FrontendFramework | dev:Interpreted,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#React_Native
+ex:ReactJS,NamedIndividual,dev:FI-Framework_Library,,,http://example.com/ontology/ReactJS
+ex:Redux,NamedIndividual,ex:FrontendArchitecture,,,http://example.com/ontology/Redux
+dev:Rhodes,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Rhodes
+dev:RhoMobile,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#RhoMobile
+mad:rkt,NamedIndividual,mad:Containerization,,,http://www.semanticweb.org/user/ontologies//MAD-Ontology#rkt
+dev:RoboVM,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#RoboVM
+ex:RubyOnRails,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/RubyOnRails
+ex:SailfishOS,NamedIndividual,ex:MobileOS,,,http://example.com/ontology/SailfishOS
+ex:SCSS,NamedIndividual,dev:FI-Language,,,http://example.com/ontology/SCSS
+dev:Sencha_Touch,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Sencha_Touch
+dev:Smartface_Cloud,NamedIndividual,dev:FrontendFramework | dev:Interpreted,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Smartface_Cloud
+ex:Spring,NamedIndividual,dev:BackendFramework,,,http://example.com/ontology/Spring
+dev:Stencil.js,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Stencil.js
+ex:Svelte,NamedIndividual,dev:FI-Framework_Library,,,http://example.com/ontology/Svelte
+dev:Svelte,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Svelte
+ex:SwiftRuntime,NamedIndividual,mad:RuntimeEnvironment,,,http://example.com/ontology/SwiftRuntime
+dev:Tabris.js,NamedIndividual,dev:FrontendFramework | dev:Interpreted,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Tabris.js
+dev:Titanium_Appcelerator,NamedIndividual,dev:FrontendFramework | dev:Interpreted,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Titanium_Appcelerator
+dev:Titanium_Studio,NamedIndividual,dev:FrontendFramework | dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Titanium_Studio
+ex:Tizen,NamedIndividual,ex:MobileOS,,,http://example.com/ontology/Tizen
+dev:Trigger.io,NamedIndividual,dev:FrontendFramework | dev:Hybrid,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Trigger.io
+ex:TypeScript,NamedIndividual,dev:FI-Language,,,http://example.com/ontology/TypeScript
+dev:viperHTML,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#viperHTML
+ex:Vue.js,NamedIndividual,dev:FI-Framework_Library,,,http://example.com/ontology/Vue.js
+dev:Vue.js,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Vue.js
+ex:WebComponents,NamedIndividual,dev:FI-Framework_Library,,,http://example.com/ontology/WebComponents
+dev:WebRatio,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#WebRatio
+dev:WebView,NamedIndividual,dev:ExecutionEnvironment | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#WebView
+dev:Weex,NamedIndividual,dev:FrontendFramework | dev:Interpreted,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Weex
+dev:Windows_Phone_Store,NamedIndividual,dev:AppMarket | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Windows_Phone_Store
+ex:WindowsPhone,NamedIndividual,ex:MobileOS,,,http://example.com/ontology/WindowsPhone
+dev:Xamarin,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Xamarin
+dev:Xcode,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Xcode
+dev:XIS-Mobile,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#XIS-Mobile
+dev:Xmob,NamedIndividual,dev:FrontendFramework | dev:Model-Driven,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Xmob
+dev:Xojo_IDE,NamedIndividual,dev:IDE,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Xojo_IDE
+dev:Xojo_Mobile,NamedIndividual,dev:Cross-compiled | dev:FrontendFramework,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Xojo_Mobile
+dev:Zuix,NamedIndividual,dev:FrontendFramework | dev:ProgressiveWebApps,,,http://www.semanticweb.org/user/ontologies/2021/2/untitled-ontology-8#Zuix
